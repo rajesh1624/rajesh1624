@@ -1,16 +1,104 @@
-## Hi there 👋
+# 👋 Hi, I'm Rajesh Chauhan
 
-<!--
-**rajesh1624/rajesh1624** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Scientist | AI Engineering Enthusiast
 
-Here are some ideas to get you started:
+I am a professional transitioning from **Clinical Analytics Domain** into **Data Science** and **AI Engineering**, combining over **15 years of industry experience** with modern AI and Machine Learning technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to build intelligent systems that solve real-world business problems while continuously expanding my expertise in Data Science, Machine Learning, Generative AI, and Agentic AI.
+
+---
+
+# 📊 Data Science & Machine Learning
+
+### Focus Areas
+
+- Data Science
+- Machine Learning
+- Statistical Analysis
+- Predictive Analytics
+- Data Visualization
+- SQL & Databases
+- Time Series Forecasting
+
+### Featured Projects
+
+- Customer Churn Prediction
+- Statistical Analysis Projects
+- Hypothesis Testing Projects
+- SQL Projects
+- Tableau Dashboards
+
+> More projects are continuously being added.
+
+---
+
+# 🤖 AI Engineering
+
+### Generative AI • Agentic AI
+
+### Focus Areas
+
+- Large Language Models (LLMs)
+- Prompt Engineering
+- AI Agents
+- Retrieval-Augmented Generation (RAG)
+- FastAPI
+- Model APIs
+- AI Workflows
+
+### Featured Projects
+
+- ✅ Project Zero – AI Agent
+- 🚧 More AI Engineering projects coming soon...
+
+---
+
+# 🛠️ Technical Skills
+
+**Programming**
+
+- Python
+- SQL
+
+**Data Science**
+
+- Pandas
+- NumPy
+- Scikit-learn
+- Statistics
+- Machine Learning
+- Tableau
+
+**AI Engineering**
+
+- Generative AI
+- Agentic AI
+- Groq API
+- OpenAI API
+- FastAPI
+- Git
+- GitHub
+
+---
+
+# 🌱 Currently Learning
+
+- AI Engineering
+- Generative AI
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Model Context Protocol (MCP)
+- LangGraph
+
+---
+
+# 📫 Connect With Me
+
+- 💼 LinkedIn
+- 💻 GitHub
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
+
+I enjoy building practical projects, learning new technologies, and continuously improving my skills in Data Science and AI Engineering.
