@@ -2,7 +2,7 @@
 
 ### Data Scientist | AI Engineering Enthusiast
 
-I am a professional transitioning from **Clinical Analytics Domain** into **Data Science** and **AI Engineering**, combining over **15 years of industry experience** with modern AI and Machine Learning technologies.
+I am a professional transitioning from **Clinical Research & Clinical Analytics Domain** into **Data Science** and **AI Engineering**, combining over **15 years of industry experience** with modern AI and Machine Learning technologies.
 
 My goal is to build intelligent systems that solve real-world business problems while continuously expanding my expertise in Data Science, Machine Learning, Generative AI, and Agentic AI.
 
