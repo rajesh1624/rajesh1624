@@ -55,29 +55,67 @@ My goal is to build intelligent systems that solve real-world business problems 
 
 # 🛠️ Technical Skills
 
-**Programming**
+### Programming & Databases
 
 - Python
 - SQL
+- MongoDB
 
-**Data Science**
+### Data Science & Machine Learning
 
 - Pandas
 - NumPy
+- Matplotlib
+- Seaborn
 - Scikit-learn
+- TensorFlow
+- Keras
+- PyTorch
 - Statistics
 - Machine Learning
-- Tableau
+- Deep Learning
+- Natural Language Processing (NLP)
+- Predictive Analytics
+- Time Series Forecasting
+- Hypothesis Testing
 
-**AI Engineering**
+### Business Intelligence & Analytics
+
+- Power BI
+- Tableau
+- KNIME
+- Google BigQuery
+- Microsoft Excel
+
+### AI Engineering
 
 - Generative AI
 - Agentic AI
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- AI Agents
 - Groq API
 - OpenAI API
 - FastAPI
 - Git
 - GitHub
+
+### Development Tools & Environments
+
+- Visual Studio Code
+- Jupyter Notebook
+- Google Colab
+- UV Package Manager
+
+### Domain Expertise
+
+- Clinical Research Analytics
+- Risk-Based Monitoring (RBM)
+- Global Clinical Trial Operations
+- Business Intelligence
+- Data-Driven Decision Making
+
 
 ---
 
@@ -90,12 +128,13 @@ My goal is to build intelligent systems that solve real-world business problems 
 - Model Context Protocol (MCP)
 - LangGraph
 
----
 
+---
 # 📫 Connect With Me
 
 - 💼 LinkedIn
 - 💻 GitHub
+
 
 ---
 
