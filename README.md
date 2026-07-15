@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Rajesh Chauhan
 
-### Data Scientist | AI Engineering Enthusiast
+### ### Data Scientist | AI Engineer (Generative AI & Agentic AI)
 
 I am a professional transitioning from **Clinical Research & Clinical Analytics Domain** into **Data Science** and **AI Engineering**, combining over **15 years of industry experience** with modern AI and Machine Learning technologies.
 
@@ -21,6 +21,8 @@ My goal is to build intelligent systems that solve real-world business problems 
 - Time Series Forecasting
 
 ### Featured Projects
+
+> *(Project links will be updated as repositories are organized.)*
 
 - Customer Churn Prediction
 - Statistical Analysis Projects
@@ -48,7 +50,7 @@ My goal is to build intelligent systems that solve real-world business problems 
 
 ### Featured Projects
 
-- ✅ Project Zero – AI Agent
+- 🤖 [Project Zero – AI Agent] (https://github.com/rajesh1624/project-zero-ai-agent)  
 - 🚧 More AI Engineering projects coming soon...
 
 ---
