@@ -51,7 +51,7 @@ Backed by over 15 years of experience in Clinical Research and Clinical Analytic
 ### Featured Projects
 
 - 🤖 [Project Zero – AI Agent] (https://github.com/rajesh1624/project-zero-ai-agent)  
-- 🚧 More AI Engineering projects coming soon...
+- 🚧 [project-02-streamlit-ai-agent] (https://github.com/rajesh1624/project-02-streamlit-ai-agent)
 
 ---
 
