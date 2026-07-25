@@ -2,9 +2,9 @@
 
 ### ### Data Scientist | AI Engineer (Generative AI & Agentic AI)
 
-I am a professional transitioning from **Clinical Research & Clinical Analytics Domain** into **Data Science** and **AI Engineering**, combining over **15 years of industry experience** with modern AI and Machine Learning technologies.
+AI Engineer and Data Science enthusiast passionate about building intelligent applications using Python, Large Language Models (LLMs), and Agentic AI. I enjoy designing practical AI solutions, exploring emerging technologies, and continuously learning through real-world projects.
 
-My goal is to build intelligent systems that solve real-world business problems while continuously expanding my expertise in Data Science, Machine Learning, Generative AI, and Agentic AI.
+Backed by over 15 years of experience in Clinical Research and Clinical Analytics, I combine strong domain expertise with modern AI and Machine Learning skills to develop reliable, user-focused applications.
 
 ---
 
